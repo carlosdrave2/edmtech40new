@@ -1,0 +1,25 @@
+RewriteEngine On
+
+# Redirect old URL to new URL (with or without trailing slash)
+RewriteRule ^apoios/?$ /cofinan [R=301,L]
+
+# Specific redirect for QR code link
+RewriteRule ^contactos/$ /contactos [R=301,L]
+
+# Don't rewrite files or directories
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Handle specific case for /en/file/ to serve /en/file.php or /en/file.html
+RewriteRule ^en/clients/$ /en/clients [L]
+
+# Rewrite for .php file extension
+RewriteCond %{REQUEST_FILENAME}.php -f
+RewriteRule ^(.+)$ $1.php [L,QSA]
+
+# Rewrite for .html file extension
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^(.+)$ $1.html [L,QSA]
+
+
+

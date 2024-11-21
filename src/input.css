@@ -1,0 +1,151 @@
+/* ./your-css-folder/styles.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+
+    /*-----custom css------*/
+    @font-face {
+        font-family: Sora;
+        src: url(assets/fonts/Sora-Thin.ttf);
+        font-style:normal;
+        font-weight:100;
+    }
+    @font-face {
+        font-family: Sora;
+        src: url(assets/fonts/Sora-ExtraLight.ttf);
+        font-style:normal;
+        font-weight:200;
+    }
+    @font-face {
+        font-family: Sora;
+        src: url(assets/fonts/Sora-Light.ttf);
+        font-style:normal;
+        font-weight:300;    
+    }
+    @font-face {
+        font-family: Sora;
+        src: url(assets/fonts/Sora-Regular.ttf);
+        font-style:normal;
+        font-weight:400;
+    }
+    @font-face {
+        font-family: Sora;
+        src: url(assets/fonts/Sora-Medium.ttf);
+        font-style:normal;
+        font-weight:500;
+    }
+    @font-face {
+        font-family: Sora;
+        src: url(assets/fonts/Sora-SemiBold.ttf);
+        font-style:normal;
+        font-weight:600;
+    }
+    @font-face {
+        font-family: Sora;
+        src: url(assets/fonts/Sora-Bold.ttf);
+        font-style:normal;
+        font-weight:700;
+    }
+    @font-face {
+        font-family: Sora;
+        src: url(assets/fonts/Sora-ExtraBold.ttf);
+        font-style:normal;
+        font-weight:800;
+    }
+    
+    @keyframes fadeInLtR{
+        0%{
+            opacity: 0;
+            transform: translateX(-100%);
+        }
+        100%{
+            opacity: 1;
+            transform: translateX(0%);
+        }
+    }
+    .fadeInLtR-class{
+        animation: fadeInLtR 1s;
+    }
+   
+    @keyframes fadeInRtL{
+        0%{
+            opacity: 0;
+            transform: translateX(100%);
+        }
+        100%{
+            opacity: 1;
+            transform: translateX(0%);
+        }
+    }
+    .fadeInRtL-class{
+        animation: fadeInRtL 1s;
+    }
+
+    @keyframes fadeUp{
+        0%{
+            opacity: 0.5;
+            transform: translateY(50%);
+        }
+        100%{
+            opacity: 1;
+            transform: translateY(0%);
+        }
+    }
+    .fadeUp-class{
+        animation: fadeUp 1s;
+    }
+
+    @keyframes fadeGrowUp{
+        0%{
+            opacity: 0;
+            transform: translateY(75%) scale(0);
+ 
+        }
+        100%{
+            opacity: 1;
+            transform: translateY(0%) scale(1);
+
+        }
+    }
+    .fadeGrowUp-class{
+        animation: fadeGrowUp 1s;
+    }
+
+    @keyframes fadeGrowRot{
+        0%{
+            opacity: 0;
+            transform: rotate(0deg) scale(0);
+        }
+        
+        100%{
+            opacity: 1;
+            transform: rotate(45deg) scale(1);
+        }
+    }
+
+     :root {
+        --swiper-theme-color: #2195bf !important;
+    }
+
+
+}
+
+    
+.underline-6{
+    padding: 0 .2em;
+    box-shadow: inset 0 -.6em #34beea;
+    }
+
+.underline-6-black{
+    padding: 0 .2em;
+    box-shadow: inset 0 -1.2em black; /*originalmente o valor era de -.6em */
+    }
+
+.grecaptcha-badge { 
+    visibility: hidden; 
+    }
+
+
+
