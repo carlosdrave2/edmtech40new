@@ -1,3 +1,10 @@
+
+let currentLocation = location.href;
+let activeLang = "";
+let fileFromPath = currentLocation.split("/").pop();
+
+import {renderMenu} from './menu.js'
+
 // HTML Include Utility
 function includeHTML() {
   // Select all elements with the 'include-html' attribute that haven't been processed yet
@@ -36,7 +43,10 @@ function includeHTML() {
 }
 
 // Run the include function when the DOM is fully loaded
-document.addEventListener('DOMContentLoaded', includeHTML);
+document.addEventListener('DOMContentLoaded', ()=> {
+  includeHTML()
+  renderMenu(currentLocation, activeLang)
+});
 
 // Optional: Re-run inclusion if dynamically added elements might need it
 function reincludeHTML() {
