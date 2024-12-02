@@ -1,0 +1,53 @@
+<form id="form" method="post" novalidate>       
+
+    <fieldset class="input-control h-20">
+        <label class="font-medium text-gray-300" for="emailadress">email</label>
+        <input id="email" class="border-black p-2  w-full focus:black outline-none focus:border-2" type="email" name="email" placeholder="joe@mail.com">
+        <small class="text-red-700"></small>
+    </fieldset>
+
+    <fieldset class="input-control h-20">
+        <label class="font-medium text-gray-300" for="fname">nome</label>
+        <input id="fname" class="border-black p-2  w-full focus:black outline-none focus:border-2" type="text" id="fname" name="fname" placeholder=""> </br>
+    </fieldset>
+
+    <fieldset class="input-control h-20">
+        <label class="font-medium text-gray-300" for="lname">apelido</label>
+        <input id="lname" class="border-black p-2  w-full focus:black outline-none focus:border-2" type="text" id="lname" name="lname" placeholder=""> </br>
+    </fieldset>
+
+    <fieldset class="input-control">
+        <label class="font-medium text-gray-300" for="message" >mensagem</label>
+        <textarea id="message" class="border-black p-2  w-full focus:black outline-none focus:border-2" type="textarea" rows="4" id="message" name="message" placeholder="Prometemos ser breves na resposta."></textarea>
+        <small class="text-red-700"></small>
+    </fieldset>
+
+    <!-- <input type="hidden" name="_next" value="https://edmtech.pt/contactos.php"> -->
+
+    <!-- <input type="hidden" name="_captcha" value="false"> -->
+    <div id="success-submit" class="my-2 text-white"></div>
+    
+    <fieldset id="submit-button">
+
+        <button  class="bg-black text-white px-4 py-2 mt-4 flex g-recaptcha" 
+                type="submit" 
+                name="submit"  
+                data-callback="onSubmit" 
+                data-sitekey="6LeB4KYnAAAAAN_e4JoFJYKTqOoKj1N9yhT2rB8t">
+                enviar
+            <svg xmlns="http://www.w3.org/2000/svg" class="pl-2 h-6 w-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+            </svg>
+        </button>
+
+        <!-- <p class="">Mensagem enviada com sucesso!</p> -->
+
+    </fieldset>
+
+    <div class="mt-8 text-xs text-gray-300">
+        Este site é protegido pelo reCAPTCHA da Google e a sua
+        <span class="text-black"><a href="https://policies.google.com/privacy">Política de Privacidade</a></span> e
+        <span class="text-black"></span><a href="https://policies.google.com/terms">Termos e condições</a></span> são aplicados.
+    </div>
+
+</form>
