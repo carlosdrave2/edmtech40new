@@ -1,5 +1,5 @@
 
-import {renderMenu} from './menu.js'
+import {toggleSection} from './images.js'
 
 function includeHTML() {
 
@@ -23,13 +23,20 @@ function includeHTML() {
   });
 }
 
-// Run the include function when the DOM is fully loaded
 document.addEventListener('DOMContentLoaded', ()=> {
   includeHTML()
-  renderMenu(currentLocation, activeLang) //importar vairáveis
+  toggleSection('section1')
+  //renderMenu(currentLocation, activeLang) //importar vairáveis
 });
 
-// Optional: Re-run inclusion if dynamically added elements might need it
-function reincludeHTML() {
+const sections = Array.from(document.querySelectorAll("#section1-title, #section2-title, #section3-title"))
+
+sections.forEach(section => {
+  section.addEventListener('click',  () => { 
+    toggleSection(section) 
+  })
+})
+
+function reincludeHTML() {// Optional: Re-run inclusion if dynamically added elements might need it
   includeHTML();
 }
