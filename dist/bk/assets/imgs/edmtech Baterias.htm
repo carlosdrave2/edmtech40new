@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="pt"><head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex"><!--Retirar wquando ficar live-->
+    <link href="edmtech%20Baterias_files/output.css" rel="stylesheet">
+    <link rel="stylesheet" href="edmtech%20Baterias_files/swiper-bundle.min.css">
+    <script src="edmtech%20Baterias_files/swiper-bundle.min.js"></script>
+    <script src="edmtech%20Baterias_files/lottie-player.js"></script>
+    <script defer="defer" src="edmtech%20Baterias_files/cdn.min_002.js"></script>
+    <script defer="defer" src="edmtech%20Baterias_files/cdn.min.js"></script>
+    <style>
+        [x-cloak] { display: none !important; }
+    </style>
+
+
+    <title>edmtech | Baterias</title>
+    <link rel="icon" type="image/x-icon" href="http://localhost/edmtech_tailwind_php/dist/assets/imgs/favicon-07-1-32x32.png">
+    
+</head>
+<body x-data="{navbarOpen: false, scrolledFromTop: false, isModalOpen: false}" @scroll.window="window.pageYOffset &gt; 60 ? scrolledFromTop = true : scrolledFromTop = false" class="font-sora font-normal text-sm w-full text-edm-gray1" x-on:keydown.escape="isModalOpen=false" cz-shortcut-listen="true"> <!--comentado @scroll.window="window.pageYOffset > 60 ? scrolledFromTop = true : scrolledFromTop = false"-->
+    <div class="relative z-1 min-h-screen bg-white">   
+<!--MENU-->
+        <div class="fixed w-screen bg-black bg-opacity-0 z-50 transition duration-100 bg-opacity-50" :class="{'bg-opacity-50': scrolledFromTop}"> <!--navigation full width   :class="{'h-24': !scrolledFromTop, 'h-12': scrolledFromTop}"-->
+        <div class="flex justify-between max-w-screen-xl items-center mx-auto text-white px-4 md:px-12 h-16 "> <!--navigation 1280p -->
+    <div><!--logo-->
+        <a href="http://localhost/edmtech_tailwind_php/dist/index.php">
+            <img src="edmtech%20Baterias_files/logo_300x72.png" alt="logo" class="h-10">
+        </a>
+    </div>
+    <nav class="flex justify-center ">
+        
+        <ul class="fixed left-0 right-0 min-h-screen space-y-4 p-16 transform translate-x-full transition duration-200 bg-black mt-12 mx-auto text-3xl
+                    md:relative md:flex md:min-h-0 md:space-y-0 md:space-x-6 md:p-0  md:mt-2 md:translate-x-0 md:bg-transparent md:text-sm" :class="{'translate-x-full': !navbarOpen, 'translate-x-0': navbarOpen}"> 
+            <li>
+                <a class="menu-link" href="http://localhost/edmtech_tailwind_php/dist/index.php">
+                    <span>Início</span>
+                </a>
+            </li>
+            <li>
+                <a class="menu-link" href="http://localhost/edmtech_tailwind_php/dist/areas.php">
+                    <span>Áreas de Atuação</span>
+                </a>
+            </li>
+            <li>
+                <a class="menu-link" href="http://localhost/edmtech_tailwind_php/dist/casos_estudo.php">
+                    <span>Casos de Estudo</span>
+                </a>
+            </li>
+            <li class="border-b-2 border-black">
+                <a class="menu-link" href="http://localhost/edmtech_tailwind_php/dist/baterias.php">
+                    <span>Baterias</span>
+                </a>
+            </li>
+            <li>
+                <a class="menu-link" href="http://localhost/edmtech_tailwind_php/dist/contactos.php">
+                    <span>Contactos</span>
+                </a>
+            </li>
+        </ul>
+
+        <div id="menu-langs" class="mt-2 px-4 md:px-12 text-black">
+            <a id="lang-pt" class="lang-link text-white" href="">PT&nbsp;</a>|<a class="lang-link" id="lang-eng" href="http://localhost/edmtech_tailwind_php/dist/baterias-en.php">&nbsp;ENG</a>
+        </div>
+        
+        <button class="md:hidden text-white w-10 h-10 relative focus:outline-none " @click="navbarOpen = !navbarOpen">
+            <div class="block w-5 absolute left-1/2 top-1/2   transform  -translate-x-1/2 -translate-y-1/2">
+                <span aria-hidden="true" class="block absolute h-0.5 w-5 bg-current transform transition duration-500 ease-in-out -translate-y-1.5" :class="{'rotate-45': navbarOpen,' -translate-y-1.5': !navbarOpen }"></span>
+                <span aria-hidden="true" class="block absolute  h-0.5 w-5 bg-current   transform transition duration-500 ease-in-out" :class="{'opacity-0': navbarOpen } "></span>
+                <span aria-hidden="true" class="block absolute h-0.5 w-5 bg-current transform transition duration-500 ease-in-out translate-y-1.5" :class="{'-rotate-45': navbarOpen, ' translate-y-1.5': !navbarOpen}"></span>
+            </div>
+        </button>
+        
+    </nav>
+    
+          
+</div>
+        </div>
+<!--END - MENU-->
+        <main class="relative z-10 bg-white ">
+<!--HEADER-->
+
+                <header class="z-0 relative flex  h-screen items-end justify-center overflow-hidden "><!-- -mt-16 -->
+                    <div class="max-w-screen-xl mx-auto z-30 p-20"> <!---->
+                            
+                            <button class="bg-black text-white px-4 py-2 mt-10 flex" @click="isModalOpen = true">ver vídeo
+                                <svg xmlns="http://www.w3.org/2000/svg" class="pl-2 h-6 w-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                                </svg>
+                            </button>
+
+                            <div x-show="isModalOpen" class="absolute inset-0 flex items-center justify-center bg-gray-700 bg-opacity-50" style="display: none;">
+                                <div @click.away="isModalOpen = false" class="max-w-screen-xl max-h-full">
+                                    <div class="flex items-center justify-end">
+                                        <svg @click="isModalOpen=false" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                                        </svg>             
+                                    </div>
+                                    <video autoplay="autoplay" loop="" muted="muted" controls="controls" class=" md:p-16 p-6 bg-white ">
+                                        <source src="edmtech%20Baterias_files/batteries_vid_1080.mp4" type="video/mp4">
+                                        Your browser does not support the video tag.
+                                    </video>
+                                </div>
+                            </div>   
+                    </div>
+
+                    <video autoplay="autoplay" loop="" muted="muted" class="absolute  z-10 w-auto min-w-full min-h-full max-w-none">
+                        <source src="edmtech%20Baterias_files/batteries_vid.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                    
+                </header>
+<!--END - HEADER-->
+
+
+<!---APRESENTAÇÃO BATERIAS-->
+            <section>
+                <div class=" max-w-screen-xl mx-auto md:px-16 px-8 md:py-24 mb-12">
+                    <div class=" md:flex" x-intersect="$el.classList.add('fadeInLtR-class')">
+                        <div class="basis-2/3 "><!--coluna 1-->
+                            <div class="md:flex justify-items-center items-center">
+                                <svg class="md:w-1/6 w-1/4 " version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100;" xml:space="preserve">
+                            <!--<style type="text/css">
+                                .st0{fill:#38BEE8;}
+                            </style>-->
+                            <path class="st0" d="M90.93,25.59L50.03,1.97c-0.31-0.18-0.69-0.18-1,0L8.14,25.59c-0.31,0.18-0.5,0.51-0.5,0.87v47.22
+                                c0,0.36,0.19,0.69,0.5,0.87l40.9,23.61c0.15,0.09,0.33,0.13,0.5,0.13s0.35-0.04,0.5-0.13l40.9-23.61c0.31-0.18,0.5-0.51,0.5-0.87
+                                V26.45C91.43,26.09,91.24,25.76,90.93,25.59z M89.43,27.03v45.41l-9.05-5.08V50.13c0-0.18-0.1-0.34-0.25-0.43l-14.92-8.62V23.85
+                                c0-0.18-0.1-0.34-0.25-0.43L50.03,14.8V4.28L89.43,27.03z M34.36,41.95l14.67,8.47v16.94l-14.67,8.47l-14.67-8.47V50.42L34.36,41.95
+                                z M49.53,15.66l14.67,8.47v16.95l-14.67,8.47l-14.67-8.47V24.13L49.53,15.66z M50.03,50.42l14.67-8.47l14.67,8.47v16.94l-14.67,8.47
+                                l-14.67-8.47V50.42z M49.03,4.28V14.8l-14.92,8.62c-0.15,0.09-0.25,0.25-0.25,0.43v17.23L18.93,49.7c-0.15,0.09-0.25,0.25-0.25,0.43
+                                v17.23l-9.05,5.17v-45.5L49.03,4.28z M49.53,96.14L10.14,73.39l9.04-5.16l14.92,8.62c0.08,0.04,0.16,0.07,0.25,0.07
+                                s0.17-0.02,0.25-0.07l14.92-8.62l14.92,8.62c0.08,0.04,0.16,0.07,0.25,0.07s0.17-0.02,0.25-0.07l14.93-8.62L89,73.35L49.53,96.14z"></path>
+                            <path class="st0" d="M49.28,43.18c0.08,0.04,0.16,0.07,0.25,0.07s0.17-0.02,0.25-0.07l8.78-5.07c0.15-0.09,0.25-0.25,0.25-0.43
+                                V27.54c0-0.18-0.1-0.34-0.25-0.43l-8.78-5.07c-0.15-0.09-0.35-0.09-0.5,0L40.5,27.1c-0.15,0.09-0.25,0.25-0.25,0.43v10.14
+                                c0,0.18,0.1,0.34,0.25,0.43L49.28,43.18z M41.25,27.83l8.28-4.78l8.28,4.78v9.56l-8.28,4.78l-8.28-4.78V27.83z"></path>
+                            <path class="st0" d="M64.96,69.46l8.78-5.07c0.15-0.09,0.25-0.25,0.25-0.43V53.82c0-0.18-0.1-0.34-0.25-0.43l-8.78-5.07
+                                c-0.15-0.09-0.35-0.09-0.5,0l-8.78,5.07c-0.15,0.09-0.25,0.25-0.25,0.43v10.14c0,0.18,0.1,0.34,0.25,0.43l8.78,5.07
+                                c0.08,0.04,0.16,0.07,0.25,0.07S64.88,69.51,64.96,69.46z M56.43,63.67v-9.56l8.28-4.78l8.28,4.78v9.56l-8.28,4.78L56.43,63.67z"></path>
+                            <path class="st0" d="M25.33,64.39l8.78,5.07c0.08,0.04,0.16,0.07,0.25,0.07s0.17-0.02,0.25-0.07l8.78-5.07
+                                c0.15-0.09,0.25-0.25,0.25-0.43V53.82c0-0.18-0.1-0.34-0.25-0.43l-8.78-5.07c-0.15-0.09-0.35-0.09-0.5,0l-8.78,5.07
+                                c-0.15,0.09-0.25,0.25-0.25,0.43v10.14C25.08,64.14,25.17,64.3,25.33,64.39z M26.08,54.11l8.28-4.78l8.28,4.78v9.56l-8.28,4.78
+                                l-8.28-4.78V54.11z"></path>
+                            <animate attributeName="fill" values="#36BCE7;#A671B0;#E6503D;#A68DB7;#36BCE7" dur="1s" repeatCount="indefinite"></animate>
+                                </svg>
+                                <h1 class="text-gray-500 font-light text-3xl pl-6 py-8">As nossas baterias</h1>
+                            </div>
+                            <div>
+                                <p class="pt-4 text-lg md:pl-36 pl-8">
+                                    A edmtech desenvolve e produz baterias costumizadas. <br>Desde
+ o desenvolvimento à produção, a edm.batteries tem criado soluções nas 
+mais variadas áreas. 
+                                    Juntamente com a bateria, a edmtech 
+desenvolve os BMS (Battery Management System), a electrónica e as caixas
+ à sua medida.
+                                </p>
+                            </div>                            
+                        </div>                        
+                    </div>                   
+                </div>             
+            </section>
+
+            <section class="md:grid grid-cols-3">
+                <img src="edmtech%20Baterias_files/bat_01.jpg" alt="">
+                <img src="edmtech%20Baterias_files/bat_02.jpg" alt="">
+                <img src="edmtech%20Baterias_files/bat_03.jpg" alt="">
+            </section>
+<!---END-APRESENTAÇÃO BATERIAS-->
+
+
+            
+
+<!--TRÊS CARACTERÍSTICAS BATERIAS-->
+            <div class="pb-36 md:px-12">
+                <div class=" max-w-screen-xl mx-auto ">
+                    <div class="md:grid grid-cols-3 justify-between lg:px-36 gap-x-4">
+                        <div class="mx-auto text-center pt-24 w-80 md:w-full xl:px-12"><!--coluna-->
+                            <img class="mx-auto pb-4 " src="edmtech%20Baterias_files/bat_icons-23.png" alt="">
+                            <h1 class="text-lg text-gray-900 py-4">Baterias Costumizadas</h1>
+                            <p class="py-2">A EDM produz baterias de lítio totalmente costumizáveis e adaptadas às necessidades do cliente.</p>
+                        </div><!--coluna-->
+                        <div class="mx-auto text-center pt-24 w-80 md:w-full xl:px-12">
+                            <img class="mx-auto pb-4 " src="edmtech%20Baterias_files/bat_icons-24.png" alt="">
+                            <h1 class="text-lg text-gray-900 py-4">A Melhores Marcas</h1>
+                            <p class="py-2">Utilizamos as melhores marcas na produção das baterias que necessita. Made in the EU.</p>
+                        </div><!--coluna-->
+                        <div class="mx-auto text-center pt-24 w-80 md:w-full xl:px-12">
+                            <img class="mx-auto pb-4 " src="edmtech%20Baterias_files/bat_icons-25.png" alt="">
+                            <h1 class="text-lg text-gray-900 py-4">Controlo da Qualidade</h1>
+                            <p class=" py-2">Fazemos um Controlo de Qualidade de 100% das peças que saiem das nossas instalações.</p>
+                        </div>
+                    </div>                     
+                </div>
+                <div class="max-w-screen-xl mx-auto ">
+                    <div class="md:grid grid-cols-2 justify-between lg:px-64 gap-x-4">
+                        <div class="mx-auto text-center pt-24 w-80 md:w-full  xl:px-12"><!--coluna-->
+                            <img class="mx-auto pb-4 w-1/3" src="edmtech%20Baterias_files/bat_icons-03t.png" alt="">
+                            <h1 class="text-lg text-gray-900 py-4">Baterias Costumizadas</h1>
+                            <p class="py-2">A EDM produz baterias de lítio totalmente costumizáveis e adaptadas às necessidades do cliente.</p>
+                        </div><!--coluna-->
+                        <div class="mx-auto text-center pt-24 w-80 md:w-full  xl:px-12">
+                            <img class="mx-auto pb-4 w-1/3" src="edmtech%20Baterias_files/bat_icons-02t.png" alt="">
+                            <h1 class="text-lg text-gray-900 py-4">A Melhores Marcas</h1>
+                            <p class="py-2">Utilizamos as melhores marcas na produção das baterias que necessita. Made in the EU.</p>
+                        </div><!--coluna-->
+                        
+                    </div>                     
+                </div>
+            </div>   
+<!--END-TRÊS CARACTERÍSTICAS BATERIAS-->
+
+
+<!--BMS-->
+            <div class="bg-edm-blue3">
+                <div class="max-w-screen-xl mx-auto md:px-12">
+                    <div class="md:grid grid-cols-2">
+                        <div class="text-gray-200 px-12 py-16">
+                            <h2 class="text-3xl">BMS</h2>
+                            <h1 class="text-xl">Battery Management System</h1>
+                            <p class="py-8">
+                                O BMS é o sistema electrónico que gere 
+uma bateria recarregável. É responsável por comunicar dados sobre 
+carregamentos, monitorizar os valores da voltagem, temperatura, 
+corrente, saúde da bateria, ciclos de vida, etc. O BMS é parte integral 
+de uma bateria e a edmtech desenvolve e produz todo o sistema, da 
+bateria ao BMS.
+                            </p>
+                        </div>
+                        <div x-intersect="$el.classList.add('fadeInRtL-class')" class="fadeInRtL-class">
+                            <img src="edmtech%20Baterias_files/bat_bms.jpg" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+<!--END - BMS-->
+
+<!--PROJECT FORM-->
+            <section class="relative z-10 bg-gray-200 py-12">
+                <div class="md:max-w-screen-xl mx-auto p-12 " x-intersect="$el.classList.add('fadeUp-class')">
+                    <h2 class="text-4xl py-2 text-gray-800">Diga-nos o que precisa </h2>
+                    <h1 class="py-2 mb-8 text-gray-800">Prometemos ser breves na resposta</h1>
+                        <form id="form" action="/" novalidate="">
+
+    <fieldset class="md:grid grid-cols-1 md:py-1">
+        <label class="mt-4 font-medium text-gray-500">descrição do projecto</label>
+        <textarea id="message" class="border-black p-2  w-full focus:black outline-none focus:border-2" type="textarea" rows="4" vid="message" name="message" placeholder="Descreva, de forma resumida, o projeto onde as baterias seriam aplicadas"></textarea>
+        <small class="text-red-700"></small>
+    </fieldset>
+
+    <div class="md:grid grid-cols-3 gap-8  md:py-1 mt-4">
+        <fieldset>
+            <label class="font-medium text-gray-500">tensão nominal (V)</label>
+            <input id="tension" class="border-black p-2  w-full focus:black outline-none focus:border-2" type="text" name="tension">
+        </fieldset>
+        <fieldset>
+            <label class="font-medium text-gray-500">capacidade nominal (Ah)</label>
+            <input id="nomcap" class="border-black p-2  w-full focus:black outline-none focus:border-2" type="text" name="nomcap">
+        </fieldset>
+        <fieldset>
+            <label class="font-medium  text-gray-500">data de entrega</label>
+            <input id="date" class="border-black p-2  w-full focus:black outline-none focus:border-2" type="date" name="date">
+        </fieldset>
+    </div>    
+
+    <fieldset class="md:grid grid-cols-1 md:py-1 mt-4">
+        <label class="font-medium text-gray-500">nome</label>
+        <input id="fname" class="border-black p-2  w-full focus:black outline-none focus:border-2" type="text" name="fname">
+    </fieldset>
+
+    <fieldset class="md:grid grid-cols-1 md:py-1 mt-4">
+        <label class="font-medium text-gray-500 ">apelido</label>
+        <input id="lname" class="border-black p-2  w-full focus:black outline-none focus:border-2" type="text" name="lname">
+    </fieldset>
+
+    <div class="md:grid grid-cols-2 md:py-1 gap-8 mt-4">
+        <fieldset>
+            <label class="font-medium text-gray-500">email</label>
+            <input id="email" class="border-black p-2  w-full focus:black outline-none focus:border-2" type="text" name="email">
+            <small class="text-red-700"></small>
+        </fieldset>
+        <fieldset>
+            <label class="font-medium text-gray-500">telefone</label>
+            <input id="telefone" class="border-black p-2  w-full focus:black outline-none focus:border-2" type="text" name="phone">
+        </fieldset>
+    </div>
+    <div id="success-submit" class="mt-12"></div>
+    <fieldset class="flex justify-end">
+        <button class="bg-black text-white px-4 py-2  flex z-30" type="submit">submeter
+            <svg xmlns="http://www.w3.org/2000/svg" class="pl-2 h-6 w-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+            </svg>
+        </button>
+    </fieldset>
+    
+</form>
+
+
+    <!-- <div class="text-red-600">*preenchimento obrigatório</div> -->
+                </div>
+            </section>            
+<!--END PROJECT FORM-->
+
+
+            <div class="grid grid-cols-5">
+                <div class="border-t-4 border-edm-red"></div>
+                <div class="border-t-4 border-edm-orange"></div>
+                <div class="border-t-4 border-edm-blue2"></div>
+                <div class="border-t-4 border-edm-blue3"></div>
+                <div class="border-t-4 border-y-edm-blue4"></div>
+            </div>
+
+
+<!--OUTROS-->
+            <section class="relative z-10 bg-white ">
+                <div class="md:max-w-screen-xl mx-auto md:grid grid-cols-3 justify-between lg:px-36 pt-16 gap-x-12">
+                    <div class="mx-auto mt-16">
+                        <div class="bg-edm-blue3  h-24 w-24 flex rounded-full rotate-45 justify-center items-center text-center mx-auto width-min" x-intersect="$el.classList.add('fadeGrowRot-class')">
+                            <a href="http://localhost/edmtech_tailwind_php/dist/areas.php"><svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8  text-white " fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7l4-4m0 0l4 4m-4-4v18"></path>
+                            </svg></a>
+                        </div>
+                        <h3 class="font-bold text-2xl text-center mt-8 text-black">
+                            Áreas de Atuação
+                        </h3>
+                        <p class="text-center mt-4">A EDMTECH atua em diferentes frentes, aproveitando ao máximo o seu know-how, parcerias e sinergias criadas ao longo dos anos.</p>
+                    </div>
+                    <div class="mx-auto mt-16">
+                        <div class="bg-edm-blue3  h-24 w-24 flex rounded-full rotate-45 justify-center items-center text-center mx-auto width-min" x-intersect="$el.classList.add('fadeGrowRot-class')">
+                            <a href="http://localhost/edmtech_tailwind_php/dist/batteries.php"><svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8  text-white " fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7l4-4m0 0l4 4m-4-4v18"></path>
+                            </svg></a>
+                        </div>
+                        <h3 class="font-bold text-2xl text-center mt-8 text-black">
+                            Baterias
+                        </h3>
+                        <p class="text-center mt-4">A experiência da EDMTECH no desenvolvimento de baterias costumizadas permite-nos encontrar a solução ideal para si.</p>
+                    </div>
+                    <div class="mx-auto mt-16">
+                        <div class="bg-edm-blue3  h-24 w-24 flex rounded-full rotate-45 justify-center items-center text-center mx-auto width-min" x-intersect="$el.classList.add('fadeGrowRot-class')">
+                            <a href="http://localhost/edmtech_tailwind_php/dist/casos_estudo.php"><svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8  text-white " fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7l4-4m0 0l4 4m-4-4v18"></path>
+                            </svg></a>
+                        </div>
+                        <h3 class="font-bold text-2xl text-center mt-8 text-black">
+                            Casos de Estudo
+                        </h3>
+                        <p class="text-center mt-4">Conheça alguns projectos da EDMTECH, e como abordaram os desafios dos seus clientes com sucesso.</p>
+                    </div>                      
+                </div>
+            </section>
+<!--END OUTROS-->
+
+<!--PATROCÍNIOS-->
+            <section class="relative z-10 bg-white ">
+
+            <div class="md:max-w-screen-xl mx-auto pt-36 pb-4">
+    <p class="flex flex-row justify-end p-2">Cofinanciado por:</p>
+    <a class="flex flex-row justify-end " href="http://localhost/edmtech_tailwind_php/dist/financiamento.php">
+        <img src="edmtech%20Baterias_files/financiamento-300x26.png" alt="">
+    </a>
+</div>
+            </section>
+<!--END-PATROCÍNIOS-->
+        </main>
+    </div>
+<!--FOOTER-->
+    <footer class="bg-neutral-900 py-16 z-0 sticky " style="bottom: 0px"> 
+    <div class="md:grid grid-cols-2 md:max-w-screen-xl mx-auto text-edm-gray2">
+        <div>
+            <img class="w-1/2 pl-8" src="edmtech%20Baterias_files/logo_.png" alt="">
+            <p class="my-4 mx-12">© copyright edmtech, lda. | 2020</p>
+        </div>               
+        <div class="sm:grid grid-cols-3 px-12 md:px-0">
+            <div class="mt-8">
+                <h1 class="text-neutral-100 font-semibold ">EMPRESA</h1>
+                <ul>
+                    <li class="pt-2"><a href="http://localhost/edmtech_tailwind_php/dist/index.php"> Sobre a edmtech</a></li>
+                    <li class="pt-2"><a href="http://localhost/edmtech_tailwind_php/dist/areas.php"> Áreas de Atuação</a></li>
+                    <li class="pt-2"><a href="http://localhost/edmtech_tailwind_php/dist/casos_estudo.php"> Casos de Estudo</a></li>
+                    <li class="pt-2"><a href="http://localhost/edmtech_tailwind_php/dist/baterias.php"> Baterias</a></li>
+                    <li class="pt-2"><a href="http://localhost/edmtech_tailwind_php/dist/contactos.php"> Contactos</a></li>
+                </ul>
+            </div>
+            <div class="mt-8">
+                <h1 class="text-neutral-100 font-semibold">LEGAL</h1>
+                <ul>
+                    <li class="pt-2"><a href="http://localhost/edmtech_tailwind_php/dist/financiamento.php">Apoios</a></li>
+                    <li class="pt-2"><a href="http://localhost/edmtech_tailwind_php/dist/privacidade.php">Privacidade</a></li>
+                </ul>
+            </div>
+            <div class="mt-8">
+                <h1 class="text-neutral-100 font-semibold">LEGAL</h1>
+                <ul>
+                    <li class="pt-2">info@edmtech.pt</li>
+                    <li class="pt-2">+351 234728345</li>
+                    <li class="pt-2"><p>Rua das Sudas s/n </p><p>3770-067 Oiã</p><p>Aveiro</p>  </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</footer><!--END-FOOTER-->
+    
+<!--SCRIPTS-->
+
+
+ <script src="edmtech%20Baterias_files/scripts.js"></script> 
+
+
+
+</body></html>

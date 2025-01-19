@@ -1,0 +1,69 @@
+
+<div id="menu-container" class="flex justify-between max-w-screen-xl items-center mx-auto px-4 md:px-12 h-16 text-gray-200" >
+    <div><!--logo-->
+
+        <div include-html="./components/logo_edmtech.html"></div>
+    </div>
+    <nav class="flex justify-center ">
+        
+        <ul class="fixed left-0 right-0 min-h-screen space-y-4 p-16 transform translate-x-full transition duration-200  bg-black mt-12 mx-auto text-3xl
+                    md:relative md:flex md:min-h-0 md:space-y-0 md:space-x-6 md:p-0  md:mt-2 md:translate-x-0 md:bg-transparent md:text-sm" > 
+            <li>
+                <div>
+                    <a class="menu-link" href="index">Início</a>
+                </div>
+            </li>
+            <li>
+                <div >                    
+                    <button class="flex">                      
+                        <a class="menu-link " href="baterias" class="">Baterias</a>
+                            <span  class=" ml-1">
+                                <svg class="fill-current h-5 w-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" x-on:click="open = true">
+                                <path d="M9.293 12.95l.707.707L15.657 8l-1.414-1.414L10 10.828 5.757 6.586 4.343 8z"/>
+                                </svg>
+                            </span>
+                        </svg>
+                    </button>
+                    <ul class="bg-black text-white  absolute py-2 mt-4 "
+                        style="min-width:10rem">                       
+                        <li><a href="baterias-ev-lev" class="block hover:bg-gray-500 whitespace-no-wrap py-2 px-4">LEV & EV</a></li>
+                        <li><a href="baterias-industrial" class="block hover:bg-gray-500 whitespace-no-wrap py-2 px-4">Baterias para Equipamentos Industriais</a></li>
+                        <li><a href="baterias-residencial" class="block hover:bg-gray-500 whitespace-no-wrap py-2 px-4">Baterias Residenciais</a></li>
+                    </ul>
+                </div>
+                
+            </li>
+            <li>
+                <div>
+                    <a class="menu-link" href="casos_estudo">Casos de Estudo</a>
+                </div>
+            </li>
+            <li>
+                <div>
+                    <a class="menu-link" href="sobre-nos">Sobre Nós</a>
+                </div>
+            </li>
+            <li>
+                <div>
+                    <a class="menu-link" href="contactos">Contactos</a>
+                </div>
+            </li>
+        </ul>
+
+        <div id="menu-langs" class= "mt-2 px-4 md:px-12 text-black" >
+            <a id="lang-pt" class="lang-link text-gray-200 bg-black rounded-full pl-px text-xs h-8 w-8 justify-center inline-flex items-center" href="">PT&nbsp;</a>&nbsp;
+            <a class="lang-link  text-xs" id="lang-eng" href="">&nbsp;EN</a>
+        </div>
+        
+        <button class="md:hidden text-gray-200 w-10 h-10 relative focus:outline-none " @click="navbarOpen = !navbarOpen">
+            <div class="block w-5 absolute left-1/2 top-1/2   transform  -translate-x-1/2 -translate-y-1/2">
+                <span aria-hidden="true" class="block absolute h-0.5 w-5 bg-current transform transition duration-500 ease-in-out" :class="{'rotate-45': navbarOpen,' -translate-y-1.5': !navbarOpen }"></span>
+                <span aria-hidden="true" class="block absolute  h-0.5 w-5 bg-current   transform transition duration-500 ease-in-out" :class="{'opacity-0': navbarOpen } "></span>
+                <span aria-hidden="true" class="block absolute  h-0.5 w-5 bg-current transform  transition duration-500 ease-in-out" :class="{'-rotate-45': navbarOpen, ' translate-y-1.5': !navbarOpen}"></span>
+            </div>
+        </button>
+        
+    </nav>
+    
+          
+</div>

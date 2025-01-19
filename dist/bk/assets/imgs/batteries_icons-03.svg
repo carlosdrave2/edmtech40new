@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 98.82">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: #00aad3;
+        stroke-linecap: round;
+        stroke-miterlimit: 10;
+        stroke-width: 1.4px;
+      }
+    </style>
+  </defs>
+  <line class="cls-1" x1="20.94" y1="64.15" x2="11.43" y2="69.58"/>
+  <line class="cls-1" x1="48.3" y1="5.72" x2="48.3" y2="16.76"/>
+  <line class="cls-1" x1="85.17" y1="69.58" x2="75.66" y2="64.15"/>
+  <polygon class="cls-1" points="85.17 69.58 85.17 27.01 48.3 5.72 11.43 27.01 11.43 69.58 48.3 90.87 85.17 69.58"/>
+  <polygon class="cls-1" points="34.62 24.66 34.62 40.45 48.3 48.35 61.98 40.45 61.98 24.66 48.3 16.76 34.62 24.66"/>
+  <polyline class="cls-1" points="34.62 40.45 20.94 48.35 20.94 64.15 34.62 72.05 48.3 64.15 48.3 48.35"/>
+  <polyline class="cls-1" points="48.3 64.15 61.98 72.05 75.66 64.15 75.66 48.35 61.98 40.45"/>
+  <polygon class="cls-1" points="40.38 27.98 40.38 37.13 48.3 41.7 56.22 37.13 56.22 27.98 48.3 23.41 40.38 27.98"/>
+  <polygon class="cls-1" points="26.7 51.68 26.7 60.82 34.62 65.39 42.54 60.82 42.54 51.68 34.62 47.11 26.7 51.68"/>
+  <polygon class="cls-1" points="54.06 51.68 54.06 60.82 61.98 65.39 69.9 60.82 69.9 51.68 61.98 47.11 54.06 51.68"/>
+</svg>
