@@ -11,8 +11,6 @@ const subMenuBtn = document.querySelector("#sub-menu-btn");
 const subMenu = document.querySelector("#sub-menu");
 
 function showNavBgOnScroll() {
-  //menuBasic.classList.remove("bg-black/20");
-  // aparece a barra a cinza transparente
   let scrolledY = window.scrollY;
   if (scrolledY > 1) {
     menuBasic.classList.add("bg-black/20", "backdrop-blur-sm");
@@ -196,32 +194,6 @@ window.addEventListener("load", () => {
     toggleTab(firstTab);
   }
 });
-
-/* function carousel(){
-  const tabsContent = superTabs.querySelectorAll('.tab-content')
-  tabsContent.forEach(tabContent => {
-
-
-    if(tabContent.querySelector('.max-h-screen')){
-      tabContent.classList.remove('hidden')
-    }
-})  
-}      */
-
-//mudar cor de logo onscroll
-/* window.addEventListener('scroll', () => {
-  if (fileFromPath === "index.php" || 
-    pathname === "/" || 
-    fileFromPath === "index-en.php"){
-    if (window.scrollY < 1) {
-      logoIcon.classList.remove('fill-edm-red');
-      logoIcon.classList.add('fill-gray-200');        
-    } else {
-      logoIcon.classList.remove('fill-gray-200');
-      logoIcon.classList.add('fill-edm-red');
-    }
-  }
-}); */
 
 //mudar cor de links onscroll
 /* window.addEventListener('scroll', () => {
