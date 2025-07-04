@@ -1,0 +1,7 @@
+# Use LF for text files
+*.html text eol=lf
+*.php text eol=lf
+*.js text eol=lf
+*.css text eol=lf
+# Treat SVGs as binary
+*.svg binary

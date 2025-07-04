@@ -1,67 +1,134 @@
 <form id="form" method="post" novalidate>
+  <fieldset class="md:grid grid-cols-1 md:py-1">
+    <label class="mt-4 font-medium text-base text-gray-500"
+      >descrição do projecto</label
+    >
+    <textarea
+      id="message"
+      class="border-black p-2 mt-2 w-full focus:black outline-none focus:border-2"
+      type="textarea"
+      rows="4"
+      vid="message"
+      name="message"
+      placeholder="Descreva, de forma resumida, o projeto onde as baterias seriam aplicadas"
+    ></textarea>
+    <small class="text-red-700"></small>
+  </fieldset>
 
-    <fieldset class="md:grid grid-cols-1 md:py-1">
-        <label class="mt-4 font-medium  text-base text-gray-500" >descrição do projecto</label>
-        <textarea  id="message" class="border-black p-2 mt-2 w-full focus:black outline-none focus:border-2" type="textarea" rows="4" vid="message" name="message" placeholder="Descreva, de forma resumida, o projeto onde as baterias seriam aplicadas"></textarea>
-        <small class="text-red-700"></small>
+  <div class="md:grid grid-cols-3 gap-8">
+    <fieldset class="py-1 mt-4">
+      <label class="font-medium text-base text-gray-500"
+        >tensão nominal (V)</label
+      >
+      <input
+        id="tension"
+        class="border-black p-2 mt-2 w-full focus:black outline-none focus:border-2"
+        type="text"
+        name="tension"
+      />
     </fieldset>
-
-    <div class="md:grid grid-cols-3 gap-8">
-        <fieldset class="py-1 mt-4">
-            <label class="font-medium text-base text-gray-500" >tensão nominal (V)</label>
-            <input id="tension" class="border-black p-2  mt-2 w-full focus:black outline-none focus:border-2" type="text" name="tension">
-        </fieldset>
-        <fieldset class="py-1 mt-4">
-            <label class="font-medium text-base text-gray-500" >capacidade nominal (Ah)</label>
-            <input id="nomcap" class="border-black p-2 mt-2  w-full focus:black outline-none focus:border-2" type="text" name="nomcap">
-        </fieldset>
-        <fieldset class="py-1 mt-4">
-            <label class="font-medium text-base  text-gray-500" >data de entrega</label>
-            <input id="date" class="border-black p-2 mt-2  w-full focus:black outline-none focus:border-2" type="date" name="date">
-        </fieldset>
-    </div>    
-
-    <fieldset class="md:grid grid-cols-1 md:py-1 mt-4">
-        <label class="font-medium text-base text-gray-500" >nome</label>
-        <input id="fname" class="border-black p-2 mt-2  w-full focus:black outline-none focus:border-2" type="text" name="fname">
+    <fieldset class="py-1 mt-4">
+      <label class="font-medium text-base text-gray-500"
+        >capacidade nominal (Ah)</label
+      >
+      <input
+        id="nomcap"
+        class="border-black p-2 mt-2 w-full focus:black outline-none focus:border-2"
+        type="text"
+        name="nomcap"
+      />
     </fieldset>
-
-    <fieldset class="md:grid grid-cols-1 md:py-1 mt-4">
-        <label class="font-medium text-base text-gray-500 " >apelido</label>
-        <input id="lname" class="border-black p-2 mt-2  w-full focus:black outline-none focus:border-2" type="text" name="lname">
+    <fieldset class="py-1 mt-4">
+      <label class="font-medium text-base text-gray-500">data de entrega</label>
+      <input
+        id="date"
+        class="border-black p-2 mt-2 w-full focus:black outline-none focus:border-2"
+        type="date"
+        name="date"
+      />
     </fieldset>
+  </div>
 
-    <div class="md:grid grid-cols-2 gap-8">
-        <fieldset class="py-1 mt-4">
-            <label class="font-medium text-base text-gray-500" >email</label>
-            <input id="email" class="border-black p-2 mt-2  w-full focus:black outline-none focus:border-2"  type="text" name="email">
-            <small class="text-red-700"></small>
-        </fieldset>
-        <fieldset class="py-1 mt-4">
-            <label class="font-medium text-base text-gray-500" >telefone</label>
-            <input id="telefone" class="border-black p-2 mt-2  w-full focus:black outline-none focus:border-2" type="text" name="phone">
-        </fieldset>
-    </div>
-    <div id="success-submit" class="mt-12"></div>
-    <fieldset class="flex justify-end">
-        <button  class="bg-black text-white px-4 py-2  flex z-30 g-recaptcha"  
-                type="submit" 
-                name="submit"  
-                data-callback="onSubmit" 
-                data-sitekey="6LeB4KYnAAAAAN_e4JoFJYKTqOoKj1N9yhT2rB8t">
-                submeter
-            <svg xmlns="http://www.w3.org/2000/svg" class="pl-2 h-6 w-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
-            </svg>
-        </button>
+  <fieldset class="md:grid grid-cols-1 md:py-1 mt-4">
+    <label class="font-medium text-base text-gray-500">nome</label>
+    <input
+      id="fname"
+      class="border-black p-2 mt-2 w-full focus:black outline-none focus:border-2"
+      type="text"
+      name="fname"
+    />
+  </fieldset>
+
+  <fieldset class="md:grid grid-cols-1 md:py-1 mt-4">
+    <label class="font-medium text-base text-gray-500">apelido</label>
+    <input
+      id="lname"
+      class="border-black p-2 mt-2 w-full focus:black outline-none focus:border-2"
+      type="text"
+      name="lname"
+    />
+  </fieldset>
+
+  <div class="md:grid grid-cols-2 gap-8">
+    <fieldset class="py-1 mt-4">
+      <label class="font-medium text-base text-gray-500">email</label>
+      <input
+        id="email"
+        class="border-black p-2 mt-2 w-full focus:black outline-none focus:border-2"
+        type="text"
+        name="email"
+      />
+      <small class="text-red-700"></small>
     </fieldset>
-    <div class="mt-8 text-xs text-gray-400">
-        Este site é protegido pelo reCAPTCHA da Google e a sua
-        <span class="text-black"><a href="https://policies.google.com/privacy">Política de Privacidade</a></span> e
-        <span class="text-black"><a href="https://policies.google.com/terms">Termos e condições</a></span> são aplicados.
-    </div>
-    
+    <fieldset class="py-1 mt-4">
+      <label class="font-medium text-base text-gray-500">telefone</label>
+      <input
+        id="telefone"
+        class="border-black p-2 mt-2 w-full focus:black outline-none focus:border-2"
+        type="text"
+        name="phone"
+      />
+    </fieldset>
+  </div>
+  <div id="success-submit" class="mt-12"></div>
+  <fieldset class="flex justify-end">
+    <button
+      class="bg-black text-white px-4 py-2 flex z-30 rounded-full g-recaptcha"
+      type="submit"
+      name="submit"
+      data-callback="onSubmit"
+      data-sitekey="6LeB4KYnAAAAAN_e4JoFJYKTqOoKj1N9yhT2rB8t"
+    >
+      submeter
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        class="pl-2 h-6 w-6 text-white"
+        fill="none"
+        viewBox="0 0 24 24"
+        stroke="currentColor"
+      >
+        <path
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          d="M17 8l4 4m0 0l-4 4m4-4H3"
+        />
+      </svg>
+    </button>
+  </fieldset>
+  <div class="mt-8 text-xs text-gray-400">
+    Este site é protegido pelo reCAPTCHA da Google e a sua
+    <span class="text-black"
+      ><a href="https://policies.google.com/privacy"
+        >Política de Privacidade</a
+      ></span
+    >
+    e
+    <span class="text-black"
+      ><a href="https://policies.google.com/terms">Termos e condições</a></span
+    >
+    são aplicados.
+  </div>
 </form>
 
-
-    <!-- <div class="text-red-600">*preenchimento obrigatório</div> -->
+<!-- <div class="text-red-600">*preenchimento obrigatório</div> -->

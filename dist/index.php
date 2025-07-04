@@ -19,7 +19,7 @@
     
 </head>
 <body   class="font-sora font-normal text-sm w-full text-gray-900"> <!--comentado @scroll.window="window.pageYOffset > 60 ? scrolledFromTop = true : scrolledFromTop = false"-->
-    <div class="relative min-h-screen bg-white">
+
 
 <!--MENU-->
         <div class=" z-20 absolute" > <!--navigation full width   :class="{'h-24': !scrolledFromTop, 'h-12': scrolledFromTop}"-->
@@ -64,7 +64,7 @@
                                 </svg>             
                             </div>
                             <video autoplay loop muted controls class="-mt-8">
-                                <source src="assets/videos/batteries_vid_1080.mp4" type="video/mp4"/>
+                                <source src="./assets/videos/batteries_vid_1080.mp4" type="video/mp4"/>
                                 Your browser does not support the video tag.
                             </video>
                         </div>
@@ -82,132 +82,74 @@
 
 <!---APRESENTAÇÃO EMPRESA-->
             <section >
-                <div class="relative z-10 md:grid grid-cols-2 max-w-screen-xl mx-auto px-8 -mt-4" >
-                    <div class="lg:px-12">
-                        <img class="shadow-[0_20px_30px_-20px_rgba(0,0,0,0.5)]" src="./assets/imgs/home_building_edmtech.webp" />
+                <div class="relative z-10 md:grid grid-cols-2 max-w-screen-xl mx-auto px-8 -mt-12" >
+                    <div class="px-8">
+                        <div class="lg:mx-12 border-b border-black pb-16">
+                            <img class="shadow-[0_20px_30px_-20px_rgba(0,0,0,0.5)]" src="./assets/imgs/home_building_edmtech.webp" />
+                        </div>
                     </div>
-                    <div>
-                        <div class="initial-tabs mt-16">
-                            <ul class="lg:flex text-left">
-                                <li data-tab="tab1" class="cursor-pointer px-4 mr-6 m-px tab-button">
-                                    <a class="bg-white inline-block py-2 pr-x font-semibold" >edmtech</a>
+                    <img class="pt-12 px-24" src="./assets/imgs/map_europe.png" alt="worldmap" />
+
+                </div>
+                <div class="relative max-w-screen-lg mx-auto mb-24 pb-24 z-0">
+                    <div class="mt-16">
+                        <div class="initial-tabs mt-8 flex px-16">
+                            <ul class="text-2xl">
+                                <li data-tab="tab1" class="cursor-pointer px-4  m-px tab-button">
+                                    <a class="bg-white inline-block  pr-x font-semibold" >EDMTECH</a>
                                 </li>
-                                <li data-tab="tab2" class="cursor-pointer px-4 mr-6 m-px tab-button">
-                                    <a class="bg-white inline-block py-2 pr-x font-semibold" >Mission&Values</a>
+                                <li data-tab="tab2" class="cursor-pointer px-4  m-px tab-button">
+                                    <a class="bg-white inline-block  pr-x font-semibold" >Mission&Values</a>
                                 </li>
-                                <li data-tab="tab3" class="cursor-pointer px-4 mr-6 m-px tab-button">
-                                    <a class="bg-white inline-block py-2 pr-x font-semibold" >Our story</a>
+                                <li data-tab="tab3" class="cursor-pointer px-4 m-px tab-button">
+                                    <a class="bg-white inline-block pr-x font-semibold" >Our story</a>
                                 </li>
                             </ul>
-                            <div class="w-full pt-8 pl-6">
-                                <div id="tab1"class="tab-content">EDMTECH is a technological development company. Our know-how has allowed us to expand to every production stage. Our clients can count on seemless product development all the way to production
+                        
+                            <div class="w-full pl-12 text-lg font-light text-slate-800">
+                                <div id="tab1" class="tab-content ">EDMTECH is a technological development company. </br>
+                                Our know-how has allowed us to expand to every production stage. </br>
+                                Our clients can count on seamless product development all the way to production.
+                                    <!-- <button id = "play-video-btn" class="mt-4 rounded-full text-md bg-edm-red font-semibold text-white pl-px pr-4 flex items-center">
+                                        <svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 64 64" class="pl-2 h-12 w-12 text-white" fill="none" stroke="currentColor">
+                                            <g>
+                                                <polygon  stroke-width="2" points="52.3 43.9 52.3 20.3 31.9 8.6 11.6 20.3 11.6 43.9 31.9 55.6 52.3 43.9"/>
+                                                    <line  stroke-width="2" x1="20.2" y1="38.9" x2="11.6" y2="43.9"/>
+                                                    <line  stroke-width="2" x1="31.9" y1="8.6" x2="31.9" y2="45.7"/>
+                                                    <line  stroke-width="2" x1="52.3" y1="43.9" x2="43.7" y2="38.9"/>
+                                            </g>
+                                            <polygon  stroke-width="2" points="43.7 38.9 31.9 45.7 20.2 38.9 32 18.5 43.7 38.9"/>
+                                        </svg>
+                                        labs  
+                                    </button> -->
                                 </div>
-                                <div id="tab2"class="tab-content hidden">EDMTECH is guided by a value set that defines the XXI century: environmental protection, resource optimization and quality of life. Throughout the process, our clients can count on open communication channels, competitive pricing and innovation.
+                                <div id="tab2" class="tab-content leading-relaxed hidden ">EDMTECH is guided by a value set that defines the XXI century: environmental protection, resource optimization and quality of life. </br>
+                                Throughout the process, our clients can count on open communication channels, competitive pricing and innovation.
                                 </div>
-                                <div id="tab3"class="tab-content hidden">EDMTECH is 10 years old in 2021. Starting out as technological development company called Engenho-de-Mestre with a small lab focused on electronics, design and mechanical engineering, it later took the initials of those areas of expertise and changed its name to edmtech, a company that can now both develop and produce turn key solutions all the way from proof of concept to production.
-                                </div>
+                                <div id="tab3" class="tab-content leading-relaxed hidden">
+                                    EDMTECH was 10 years old in 2021. </br> Starting out as technological development company called Engenho-de-Mestre with a small lab focused on electronics, design and mechanical engineering, it later took the initials of those areas of expertise and changed its name to edmtech, a company that can now both develop and produce turn key solutions all the way from proof of concept to production.
+                               </div>
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-3 mt-16">
+                            <div class="relative">
+                                <img class="block mt-8" src="/edmtech41/dist/assets/imgs/areas_labs_cover.webp" alt="">
+                                <p class="absolute bottom-0 left-0 bg-black text-sm text-white px-2 z-10 inline-block">R&D lab</p>
+                            </div>
+                            <div class="relative">
+                                <img class="block mt-8" src="/edmtech41/dist/assets/imgs/prod_01.jpg" alt="">
+                                <p class="absolute bottom-0 left-0 bg-black text-sm text-white px-2 z-10 inline-block">production line</p>
+                            </div>
+                            <div class="relative">
+                                <img class="block mt-8" src="/edmtech41/dist/assets/imgs/battery_cylindrical_01" alt="">
+                                <p class="absolute bottom-0 left-0 bg-black text-sm text-white px-2 z-10 inline-block">showroom</p>
                             </div>
                         </div>
                     </div>
-                </div>
-                <div class="relative max-w-screen-xl mx-auto -mt-16 pb-24 px-8 z-0">
-                    <img src="./assets/imgs/home_map_edmtech.webp" alt="worldmap" />
-                    <div class="flex -mt-12 justify-center items-center">
-                        <div class="w-4 h-4 bg-sky-400 rounded-full"> </div>
-                        <div class="font-medium text-black text-xl text-center ml-2"> edmtech technological footprint</div>
-                    </div>
+                    
                 </div>
             </section>
 <!---END APRESENTAÇÃO EMPRESA-->
-
-<!--3 TIPOS DE BATERIAS-->
-            <section class="md:grid grid-cols-3 h-auto ">
-                <a href="baterias-ev-lev">
-                    <div class="relative w-full bg-center bg-contain  bg-no-repeat bg-[url('./assets/imgs/ES_1.jpg')] overflow-hidden" style="padding-bottom: 100%;">
-                        <div class="absolute inset-0 flex flex-col items-center justify-center text-2xl font-semibold text-white md:hover:bg-edm-blue4/70 md:bg-transparent bg-edm-blue4/70">
-                            <svg xmlns="http://www.w3.org/2000/svg" class="h-16 w-16  text-white rotate-45 mb-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M8 7l4-4m0 0l4 4m-4-4v18" />
-                            </svg>    
-                            <p>Veículos Elétricos</p>
-                            <p>Mobilidade Ligeira</p>
-                        </div>
-                    </div>
-                </a>
-                <a href="baterias-industrial">
-                    <div class="relative w-full bg-center bg-cover  bg-no-repeat bg-[url('assets/imgs/pexels-aan-amrin-383798812-14998735copycopy.jpg')] overflow-hidden" style="padding-bottom: 100%;">
-                        <div class="absolute inset-0 flex flex-col items-center justify-center text-2xl font-semibold text-white md:hover:bg-edm-orange/70 md:bg-transparent bg-edm-orange/70">
-                            <svg xmlns="http://www.w3.org/2000/svg" class="h-16 w-16  text-white rotate-45 mb-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M8 7l4-4m0 0l4 4m-4-4v18" />
-                            </svg>  
-                            <p>Baterias para</p> 
-                            <p>Veículos Industriais</p>
-                        </div>
-                    </div>
-                </a>
-                <a href="baterias-residencial">
-                    <div class="relative w-full bg-center bg-cover  bg-no-repeat bg-[url('assets/imgs/RS_1.png')] overflow-hidden" style="padding-bottom: 100%;">
-                        <div class="absolute inset-0 flex flex-col items-center justify-center text-2xl font-semibold text-white md:hover:bg-edm-blue2/70 md:bg-transparent bg-edm-blue2/70">
-                            <svg xmlns="http://www.w3.org/2000/svg" class="h-16 w-16  text-white rotate-45 mb-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M8 7l4-4m0 0l4 4m-4-4v18" />
-                            </svg>  
-                            <p>Baterias Residenciais</p>
-                        </div>
-                    </div>
-                </a>
-            </section>
-<!--END 3 TIPOS DE BATERIAS--> 
-
-<!--7 CARACTERÍSTICAS BATERIAS-->
-            <div class="pb-24 md:px-12 pt-12 -mt-8">
-                <div class=" max-w-screen-xl mx-auto lg:px-64 " >
-                    <div class="md:grid grid-cols-2 justify-between  ">
-                        <div class="mx-auto text-center pt-8 w-4/5  " ><!--coluna-->
-                            <img class="mx-auto pb-4 " src="./assets/imgs/bat_icons-23.png" alt="">
-                            <h1 class="text-lg text-gray-900 py-2 font-semibold">Baterias Customizadas</h1>
-                            <p class="">A EDMTECH produz baterias de lítio totalmente custumozáveis e adaptadas às necessidades do cliente.</p>
-                        </div><!--coluna-->
-                        <div class="mx-auto text-center pt-8 w-4/5 "  >
-                            <img class="mx-auto pb-4 " src="./assets/imgs/bat_icons-24.png" alt="">
-                            <h1 class="text-lg text-gray-900 py-2 font-semibold">A Melhores Marcas</h1>
-                            <p class="">Utilizamos as melhores marcas na produção das baterias que necessita.</p>
-                        </div><!--coluna-->
-                    </div>                     
-                </div>
-                <div class="max-w-screen-xl mx-auto " >
-                    <div class="md:grid grid-cols-3 justify-between lg:px-36 ">
-                        <div class="mx-auto text-center pt-8 w-3/5  "  ><!--coluna-->
-                            <img class="mx-auto pb-4 w-1/3" src="./assets/imgs/bat_icons-03t.png" alt="">
-                            <h1 class="text-lg text-gray-900 py-2 font-semibold">Internet of Things</h1>
-                            <p class="">As nossas baterias podem integrar qualquer tipo de tecnologia IoT necessária.</p>
-                        </div><!--coluna-->
-                        <div class="mx-auto text-center pt-8 w-3/5 "  >
-                            <img class="mx-auto pb-4 w-1/3" src="./assets/imgs/bat_icons-02t.png" alt="">
-                            <h1 class="text-lg text-gray-900 py-2 font-semibold">Made in Europe</h1>
-                            <p class="">As nossas baterias são projectadas e fabricadas na Europa, próximas de si, com segurança.</p>
-                        </div><!--coluna-->
-                        <div class="mx-auto text-center pt-8 w-3/5 "  >
-                            <img class="mx-auto pb-4 w-1/3" src="./assets/imgs/bat_icons-6-01.png" alt="">
-                            <h1 class="text-lg text-gray-900 py-2 font-semibold">Certificações </h1>
-                            <p class="">As nossas baterias são certificadas por laboratórios de referência para os mais variados mercados.</p>
-                        </div><!--coluna-->
-                    </div>                     
-                </div>
-                <div class=" max-w-screen-xl mx-auto" >
-                    <div class="md:grid grid-cols-2 justify-between lg:px-64   ">
-                        <div class="mx-auto text-center pt-8 w-3/5 "  >
-                            <img class="mx-auto pb-4 " src="./assets/imgs/service.png" alt="">
-                            <h1 class="text-lg text-gray-900 py-2 font-semibold">Serviço Pós-Venda</h1>
-                            <p class="">Utilizamos as melhores marcas na produção das baterias que necessita.</p>
-                        </div><!--coluna-->
-                        <div class="mx-auto text-center pt-8 w-3/5 "  >
-                            <img class="mx-auto pb-4 " src="./assets/imgs/bat_icons-25.png" alt="">
-                            <h1 class="text-lg text-gray-900 py-2 font-semibold">Controlo da Qualidade</h1>
-                            <p class="">Fazemos um Controlo de Qualidade de 100% das peças que saiem das nossas instalações.</p>
-                        </div>
-                    </div>                     
-                </div>
-            </div>   
-<!--END-CINCO CARACTERÍSTICAS BATERIAS-->
 
 
 <!---APRESENTAÇÃO 3 TIPOS DE BATERIAS-->
@@ -224,7 +166,7 @@
                                     <polyline class="st0" points="36.9,2.9 36.9,36.9 2.9,36.9"/>
                                     <line class="st0" x1="2.9" y1="2.9" x2="36.9" y2="36.9"/>
                                 </svg>
-                                <p class="text-white text-5xl ml-2">e-bike batteries</p>
+                                <p class="text-white text-5xl ml-2">LEV batteries</p>
                             </div>
                             <div id="section1" class="tab-content mt-4 pl-12 
                             max-h-0 overflow-hidden transition-all duration-500"> <!-- CONTENT -->
@@ -249,7 +191,7 @@
                                     <polyline class="st0" points="36.9,2.9 36.9,36.9 2.9,36.9"/>
                                     <line class="st0" x1="2.9" y1="2.9" x2="36.9" y2="36.9"/>
                                 </svg>
-                                <p class="text-white text-5xl closed ml-2">industrial vehicles batteries</p>
+                                <p class="text-white text-5xl closed ml-2">industrial batteries</p>
                             </div>
                             <div id="section2" class=" tab-content mt-4 pl-12 
                             max-h-0 overflow-hidden transition-all duration-500"><!-- CONTENT -->
@@ -310,7 +252,71 @@
 <!---FIM APRESENTAÇÃO 3 TIPOS DE BATERIAS-->
 
 
+<!--7 CARACTERÍSTICAS BATERIAS-->
+            <div class="pb-24 md:px-12 pt-12 -mt-8 z-10">
+                <div class=" max-w-screen-xl mx-auto lg:px-64 " >
+                    <div class="md:grid grid-cols-2 justify-between  ">
+                        <div class="mx-auto text-center pt-8 w-4/5  " ><!--coluna-->
+                            <img class="mx-auto pb-4 " src="./assets/imgs/bat_icons-23.png" alt="">
+                            <h1 class="text-lg text-gray-900 py-2 font-semibold">Baterias Customizadas</h1>
+                            <p class="">A EDMTECH produz baterias de lítio totalmente custumozáveis e adaptadas às necessidades do cliente.</p>
+                        </div><!--coluna-->
+                        <div class="mx-auto text-center pt-8 w-4/5 "  >
+                            <img class="mx-auto pb-4 " src="./assets/imgs/bat_icons-24.png" alt="">
+                            <h1 class="text-lg text-gray-900 py-2 font-semibold">A Melhores Marcas</h1>
+                            <p class="">Utilizamos as melhores marcas na produção das baterias que necessita.</p>
+                        </div><!--coluna-->
+                    </div>                     
+                </div>
+                <div class="max-w-screen-xl mx-auto " >
+                    <div class="md:grid grid-cols-3 justify-between lg:px-36 ">
+                        <div class="mx-auto text-center pt-8 w-3/5  "  ><!--coluna-->
+                            <img class="mx-auto pb-4 w-1/3" src="./assets/imgs/bat_icons-03t.png" alt="">
+                            <h1 class="text-lg text-gray-900 py-2 font-semibold">Internet of Things</h1>
+                            <p class="">As nossas baterias podem integrar qualquer tipo de tecnologia IoT necessária.</p>
+                        </div><!--coluna-->
+                        <div class="mx-auto text-center pt-8 w-3/5 "  >
+                            <img class="mx-auto pb-4 w-1/3" src="./assets/imgs/bat_icons-02t.png" alt="">
+                            <h1 class="text-lg text-gray-900 py-2 font-semibold">Made in Europe</h1>
+                            <p class="">As nossas baterias são projectadas e fabricadas na Europa, próximas de si, com segurança.</p>
+                        </div><!--coluna-->
+                        <div class="mx-auto text-center pt-8 w-3/5 "  >
+                            <img class="mx-auto pb-4 w-1/3" src="./assets/imgs/bat_icons-6-01.png" alt="">
+                            <h1 class="text-lg text-gray-900 py-2 font-semibold">Certificações </h1>
+                            <p class="">As nossas baterias são certificadas por laboratórios de referência para os mais variados mercados.</p>
+                        </div><!--coluna-->
+                    </div>                     
+                </div>
+                <div class=" max-w-screen-xl mx-auto" >
+                    <div class="md:grid grid-cols-2 justify-between lg:px-64   ">
+                        <div class="mx-auto text-center pt-8 w-3/5 "  >
+                            <img class="mx-auto pb-4 " src="./assets/imgs/service.png" alt="">
+                            <h1 class="text-lg text-gray-900 py-2 font-semibold">Serviço Pós-Venda</h1>
+                            <p class="">Utilizamos as melhores marcas na produção das baterias que necessita.</p>
+                        </div><!--coluna-->
+                        <div class="mx-auto text-center pt-8 w-3/5 "  >
+                            <img class="mx-auto pb-4 " src="./assets/imgs/bat_icons-25.png" alt="">
+                            <h1 class="text-lg text-gray-900 py-2 font-semibold">Controlo da Qualidade</h1>
+                            <p class="">Fazemos um Controlo de Qualidade de 100% das peças que saiem das nossas instalações.</p>
+                        </div>
+                    </div>                     
+                </div>
+            </div>   
+<!--END-7 CARACTERÍSTICAS BATERIAS-->
 
+<!--PRODUCTS-->
+            <section class="relative z-10 bg-gray-100 py-12 " >
+                <?php
+                    include('./pages/components/products.php')
+                ?>
+            </section>
+<!--END PRODUCTS-->
+
+<!--3 TIPOS DE BATERIAS-->
+                <?php 
+                    include('./pages/components/battery-types.html')
+                ?>
+<!--END 3 TIPOS DE BATERIAS--> 
 
 <!--PROJECT FORM-->
             <section class="relative z-10 bg-gray-200 py-12" >
@@ -377,7 +383,6 @@
 
 <!--END OF CONTACTOS-->
 
-
             <div class="grid grid-cols-5">
                 <div class="border-t-4 border-edm-red"></div>
                 <div class="border-t-4 border-edm-orange"></div>
@@ -386,12 +391,8 @@
                 <div class="border-t-4 border-y-edm-blue4"></div>
             </div>
 
-
-
-
-
         </main>
-    </div>
+
 <!--FOOTER-->
     <?php
         include('./pages/components/footer.php')
@@ -399,7 +400,6 @@
 <!--END-FOOTER-->
     
 <!--SCRIPTS-->
-
 
     <script type="module "src="./js/scripts.js"></script> 
 </body>
