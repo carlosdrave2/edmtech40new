@@ -133,15 +133,15 @@
                         </div>
                         <div class="grid grid-cols-3 mt-16">
                             <div class="relative">
-                                <img class="block mt-8" src="/edmtech41/dist/assets/imgs/areas_labs_cover.webp" alt="">
+                                <img class="block mt-8" src="../assets/imgs/areas_labs_cover.webp" alt="">
                                 <p class="absolute bottom-0 left-0 bg-black text-sm text-white px-2 z-10 inline-block">R&D lab</p>
                             </div>
                             <div class="relative">
-                                <img class="block mt-8" src="/edmtech41/dist/assets/imgs/prod_01.jpg" alt="">
+                                <img class="block mt-8" src="../assets/imgs/prod_01.jpg" alt="">
                                 <p class="absolute bottom-0 left-0 bg-black text-sm text-white px-2 z-10 inline-block">production line</p>
                             </div>
                             <div class="relative">
-                                <img class="block mt-8" src="/edmtech41/dist/assets/imgs/battery_cylindrical_01" alt="">
+                                <img class="block mt-8" src="../assets/imgs/battery_cylindrical_01.jpg" alt="">
                                 <p class="absolute bottom-0 left-0 bg-black text-sm text-white px-2 z-10 inline-block">showroom</p>
                             </div>
                         </div>
