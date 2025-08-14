@@ -85,16 +85,16 @@
                                 </div>
                             </div> 
                             <div class="relative z-40 -ml-48 grid grid-cols-3 mt-16">
-                                <div class="">
-                                    <img class="block mt-8" src="/edmtech41/dist/assets/imgs/areas_labs_cover.webp" alt="">
+                                <div class="relative">
+                                    <img class="block mt-8" src="../assets/imgs/areas_labs_cover.webp" alt="">
                                     <p class="absolute bottom-0 left-0 bg-black text-sm text-white px-2 z-10 inline-block">development lab</p>
                                 </div>
-                                <div class="">
-                                    <img class="block mt-8" src="/edmtech41/dist/assets/imgs/prod_01.jpg" alt="">
+                                <div class="relative">
+                                    <img class="block mt-8" src="../assets/imgs/prod_01.jpg" alt="">
                                     <p class="absolute bottom-0 left-0 bg-black text-sm text-white px-2 z-10 inline-block">production line</p>
                                 </div>
-                                <div class="">
-                                    <img class="block mt-8" src="/edmtech41/dist/assets/imgs/battery_cylindrical_01" alt="">
+                                <div class="relative">
+                                    <img class="block mt-8" src="../assets/imgs/battery_cylindrical_01.jpg" alt="">
                                     <p class="absolute bottom-0 left-0 bg-black text-sm text-white px-2 z-10 inline-block">showroom</p>
                                 </div>
                             </div> 
@@ -124,16 +124,16 @@
                             </div>
                         
                             <div class="relative z-40 grid grid-cols-3 mt-24 mb-6 -mr-36">
-                                <div class="">
-                                    <img class="block mt-8" src="/edmtech41/dist/assets/imgs/areas_labs_cover.webp" alt="">
+                                <div class="relative">
+                                    <img class="block mt-8" src="../assets/imgs/areas_labs_cover.webp" alt="">
                                     <p class="absolute bottom-0 left-0 bg-black text-sm text-white px-2 z-10 inline-block">development lab</p>
                                 </div>
                                 <div class="relative">
-                                    <img class="block mt-8" src="/edmtech41/dist/assets/imgs/prod_01.jpg" alt="">
+                                    <img class="block mt-8" src="../assets/imgs/prod_01.jpg" alt="">
                                     <p class="absolute bottom-0 left-0 bg-black text-sm text-white px-2 z-10 inline-block">production line</p>
                                 </div>
                                 <div class="relative">
-                                    <img class="block mt-8" src="/edmtech41/dist/assets/imgs/battery_cylindrical_01" alt="">
+                                    <img class="block mt-8" src="../assets/imgs/battery_cylindrical_01.jpg" alt="">
                                     <p class="absolute bottom-0 left-0 bg-black text-sm text-white px-2 z-10 inline-block">showroom</p>
                                 </div>
                             </div>
@@ -163,16 +163,16 @@
                                 </div>
                             </div> 
                             <div class="relative z-40 -ml-48 grid grid-cols-3 mt-24">
-                                <div class="">
-                                    <img class="block mt-8" src="/edmtech41/dist/assets/imgs/areas_labs_cover.webp" alt="">
+                                <div class="relative">
+                                    <img class="block mt-8" src="../assets/imgs/areas_labs_cover.webp" alt="">
                                     <p class="absolute bottom-0 left-0 bg-black text-sm text-white px-2 z-10 inline-block">ESS Industria</p>
                                 </div>
-                                <div class="">
-                                    <img class="block mt-8" src="/edmtech41/dist/assets/imgs/prod_01.jpg" alt="">
+                                <div class="relative">
+                                    <img class="block mt-8" src="../assets/imgs/prod_01.jpg" alt="">
                                     <p class="absolute bottom-0 left-0 bg-black text-sm text-white px-2 z-10 inline-block">e-GPU's</p>
                                 </div>
-                                <div class="">
-                                    <img class="block mt-8" src="/edmtech41/dist/assets/imgs/battery_cylindrical_01" alt="">
+                                <div class="relative">
+                                    <img class="block mt-8" src="../assets/imgs/battery_cylindrical_01.jpg" alt="">
                                     <p class="absolute bottom-0 left-0 bg-black text-sm text-white px-2 z-10 inline-block">Forklift</p>
                                 </div>
                             </div> 
