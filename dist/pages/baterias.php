@@ -262,7 +262,7 @@
             </section>            
 <!--END PROJECT FORM-->
             <?php 
-                include('../pages/components/battery-types.html')
+                include('./pages/components/battery-types.html')
             ?>
 
             <div class="grid grid-cols-5">

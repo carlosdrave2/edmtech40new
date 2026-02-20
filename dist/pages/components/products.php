@@ -7,7 +7,7 @@
         
             <div class=" text-gray-800">
                 <div class="flex justify-center">
-                    <img class=" h-64 z-10mb-4" src="/edmtech41/dist/assets/imgs/IESS_both_racks.png" alt="">
+                    <img class=" h-64 z-10mb-4" src="./assets/imgs/IESS_both_racks.png" alt="">
                 </div>
                 <div class="bg-white -mt-40 py-8 mb-4 px-12">
                     <h2 class="font-semibold text-lg py-4 mt-32">Industrial Energy Storage System</h2>
@@ -22,7 +22,7 @@
             </div>
             <div class=" text-gray-800">
                 <div class="flex justify-center">
-                    <img class=" h-64 z-10mb-4" src="/edmtech41/dist/assets/imgs/IESS_both_racks.png" alt="">
+                    <img class=" h-64 z-10mb-4" src="./assets/imgs/IESS_both_racks.png" alt="">
                 </div>
                 <div class="bg-white -mt-40 py-8 mb-4 px-12">
                     <h2 class="font-semibold text-lg py-4 mt-32">Industrial Energy Storage System</h2>
@@ -38,7 +38,7 @@
             <div class="">                         
                 <div class=" text-gray-800">
                     <div class="flex justify-center">
-                        <img class=" h-64 z-10mb-4" src="/edmtech41/dist/assets/imgs/IESS_both_racks.png" alt="">
+                        <img class=" h-64 z-10mb-4" src="./assets/imgs/IESS_both_racks.png" alt="">
                     </div>
                     <div class="bg-white -mt-40 py-8 mb-4 px-12">
                         <h2 class="font-semibold text-lg py-4 mt-32">Industrial Energy Storage System</h2>

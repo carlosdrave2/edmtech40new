@@ -41,12 +41,20 @@
             <section class="flex text-base ">
                 <div class="md:max-w-screen-xl mx-auto p-8 pt-24 pb-36 md:px-36 mt-12 md:mt-24">
 
-                    <h3 class="text-5xl font-semibold text-gray-800 ">Qualidade</h3></br>
+                    <h2 class="text-5xl font-semibold text-gray-800 ">Sistema de Gestão da Qualidade</h3></br>
+
+                    <h3 class="text-3xl font-semibold text-gray-800 ">Missão e Valores</h3></br>
+
+                    <div class="mt-8">
+                        <p>A EDMTECH é guiada por um conjunto de valores que define o séc XXI: defesa do ambiente, otimização de recursos e melhoria da qualidade de vida. Os nossos clientes podem contar sempre com canais de comunicação abertos, preços competitivos e inovação.</p>
+                        <h4 class="font-light"></h4>
+                    </div>
+
+                    <h3 class="text-5xl font-semibold text-gray-800 ">Sistema de Gestão da Qualidade</h3></br>
 
                     <div  class="mt-8">
                         
-                        
-                        
+                         
                         <p>A Política da Qualidade da EDMTECH é transversal a toda a empresa e envolve todos(as) os(as) colaboradores(as), assentando nos seguintes princípios fundamentais:</p></br>
 
                         <h2 ><span class="font-semibold">1. Foco no cliente</span></h2></br>
